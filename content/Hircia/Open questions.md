@@ -9,3 +9,7 @@ These are areas that either require additional worldbuilding, or are up for anyo
 * How did the 'tools of creation' come into existence? Left behind by [[The First Pantheon]]? (see [[Religions and Cosmology]])
 * What are [[Mechanos]] lost artefacts? What can they do?
 * Are there other planets in the universe?
+
+Things to add below - kind of a todolist of worldbuilding:
+- Add a 'master crafter' to hircia (kind of like Doran)
+- 
