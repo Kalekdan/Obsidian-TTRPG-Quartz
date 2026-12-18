@@ -1,4 +1,4 @@
-These are areas that either require additional worldbuilding, or are up for anyone running a game in [[Hircia]] to fill in the gaps for.
+ These are areas that either require additional worldbuilding, or are up for anyone running a game in [[Hircia]] to fill in the gaps for.
 
 - What is on the [[Isle of Monza]] (aside from [[Farcury]])?
 - The specifics of politics of [[The Eastern Isle]]:
