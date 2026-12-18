@@ -1,3 +1,5 @@
+![[Pasted image 20261218091720.png]]
+
 Southelme is a small, secluded city located on a rocky stretch of coastline in the far south of [[The Northern Wilds]] and is part of the [[The Dominion of Savaria|Dominion of Savaria]]. The city is surrounded by towering cliffs on one side and the restless sea on the other, making it a natural fortress that has protected it from invaders for centuries.
 
 Despite its remote location, Southelme has a rich history and a vibrant culture. The city is home to a large community of artists, writers, and musicians who have been drawn to its serene beauty and isolation. It is also home to a thriving fishing industry, with a fleet of small boats that ply the rough waters off the coast in search of the day's catch.
