@@ -1,0 +1,5 @@
+Tallow is a master crafter situated high on the cliffs outside [[Southelme]]. He is an almost mystical figure, and one of the greatest craftsmen to live in [[Hircia]]. He does not work for coin, but instead produces weapons and armour for those he considers worthy. It is not obvious what metric he uses to assess this.
+
+Due to the limited access to materials in [[Southelme]], his products are often reforged versions of existing weaponry, or a combination of many pieces together. [[The Iron Company]] have previously pressured Tallow into producing weaponry for them, but he has consistently refused - they once tried to send soldiers to intimidate him, but they did not return.
+
+He does not produce a high volume of pieces, and the whereabouts of those that he does are rarely publicly known. A couple of exceptions to this include:

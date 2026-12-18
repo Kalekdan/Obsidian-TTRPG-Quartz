@@ -11,5 +11,5 @@
 * Are there other planets in the universe?
 
 Things to add below - kind of a todolist of worldbuilding:
-- Add a 'master crafter' to hircia (kind of like Doran)
-- 
+- Add a 'master crafter' to hircia (kind of like Doran) - see [[Tallow]]
+- Add known pieces for [[Tallow]]

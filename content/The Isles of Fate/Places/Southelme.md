@@ -7,3 +7,5 @@ Despite its remote location, Southelme has a rich history and a vibrant culture.
 Unlike other coastal cities, Southelme does not see much trade. The city's isolation has made it difficult for merchants to access, and as a result, it relies mostly on its own resources for survival. However, this isolation has also given Southelme a unique character and a strong sense of community. The people of Southelme are fiercely independent and proud of their city's rich history and culture.
 
 Despite its lack of trade, Southelme is a city with a bright future. Its beautiful setting and rich cultural heritage make it a popular destination for tourists and travelers seeking a peaceful escape from the hustle and bustle of the outside world. And with its strong sense of community and resilience, Southelme is poised to weather any challenges that may come its way.
+
+Perched high upon the cliffs, and one of the more renowned figures in Southelme, is the legendary crafter [[Tallow]].
